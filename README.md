@@ -2,9 +2,11 @@
 
 ## 你好，我是 Kevin
 
-我做 Java 后端和云原生开发，也写实时语音和 AI 视频工具。
+我做 Java 后端和云原生开发，也关注实时语音。最近主要在研究 **本地 AIGC**。
 
-最近在研究桌面语音助手的响应延迟。我说完一句话，它多久能接上？我中途插话，它能多快停下来？
+我在自己的电脑上跑图像和视频生成模型，研究如何在有限的显存下提高画质，让同一个角色在不同镜头里保持一致，动作也能自然衔接。
+
+我也在开发 [镜织 · ShotWeave](https://github.com/kvenLin/shotweave)，把这些实验用到短片创作里。
 
 [技术博客](https://kvenlin.github.io/)　·　[所有仓库](https://github.com/kvenLin?tab=repositories)
 
