@@ -8,7 +8,7 @@
 
 [技术博客](https://kvenlin.github.io/)　·　[所有仓库](https://github.com/kvenLin?tab=repositories)
 
-## 开源项目
+## 精选项目
 
 <p>
   <a href="https://github.com/kvenLin/shotweave"><img align="left" src="./assets/studio.png" width="50" alt=""><strong>镜织 · ShotWeave</strong></a><br>
